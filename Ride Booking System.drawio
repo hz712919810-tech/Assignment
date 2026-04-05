@@ -1,0 +1,192 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="keVt_eR6IDAYMohwE0Vt">
+    <mxGraphModel dx="813" dy="527" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label=":APP" id="ZiEFcWAVnRMvx_gPFMIt-41">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1">
+            <mxGeometry height="30" width="110" x="194.38" y="170" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value=":System" vertex="1">
+          <mxGeometry height="30" width="110" x="394.38" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value=":Driver" vertex="1">
+          <mxGeometry height="30" width="110" x="584.38" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-44" edge="1" parent="1" source="ZiEFcWAVnRMvx_gPFMIt-41" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="ZiEFcWAVnRMvx_gPFMIt-53" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="220" as="sourcePoint" />
+            <mxPoint x="250" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="14.68" width="330.63" x="284" y="402.73" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="12.81" width="185.29" x="543.15" y="449.23" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-47" edge="1" parent="1" source="ZiEFcWAVnRMvx_gPFMIt-43" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="ZiEFcWAVnRMvx_gPFMIt-46" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="634" y="210" as="sourcePoint" />
+            <mxPoint x="630" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="16.56" width="304.81" x="95.26" y="402.73" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-54" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="448.88" y="200" as="sourcePoint" />
+            <mxPoint x="449.88" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-57" edge="1" parent="1" source="ZiEFcWAVnRMvx_gPFMIt-53" style="endArrow=classic;html=1;rounded=0;exitX=0.933;exitY=1.245;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="260" y="296" as="sourcePoint" />
+            <mxPoint x="440" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-58" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-57" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Request Drivers" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-65" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="458.6" y="380" as="sourcePoint" />
+            <mxPoint x="630" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-66" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-65" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Assign Ride" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-67" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=0.73;exitY=-0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="632.6" y="460" as="sourcePoint" />
+            <mxPoint x="458.6" y="461" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-68" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-67" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Notify User" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-73" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.723;entryY=1.044;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="627" y="506.58" as="sourcePoint" />
+            <mxPoint x="458.6" y="506.08" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-74" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-73" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Complete Ride" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-75" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="247.16" y="570" as="sourcePoint" />
+            <mxPoint x="248" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-76" edge="1" parent="1" source="ZiEFcWAVnRMvx_gPFMIt-45" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=-0.025;exitY=0.542;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="448.88" y="665" as="sourcePoint" />
+            <mxPoint x="450" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-77" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="635.3" y="550" as="sourcePoint" />
+            <mxPoint x="636" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Ride Booking System - Book a Ride&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="268" x="242" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-79" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value=":User" vertex="1">
+          <mxGeometry height="30" width="120" x="30" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-80" edge="1" parent="1" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0.778;entryY=1.406;entryDx=0;entryDy=0;entryPerimeter=0;" target="ZiEFcWAVnRMvx_gPFMIt-53" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="440" y="326" as="sourcePoint" />
+            <mxPoint x="310" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-81" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Show Drivers &amp;amp; Fare" vertex="1">
+          <mxGeometry height="30" width="116" x="284" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-82" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="370" as="sourcePoint" />
+            <mxPoint x="440" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-83" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-82" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Book Ride" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-85" edge="1" parent="1" source="ZiEFcWAVnRMvx_gPFMIt-53" style="endArrow=none;html=1;rounded=0;exitX=0.465;exitY=0.923;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="440" as="sourcePoint" />
+            <mxPoint x="440" y="422" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-86" edge="1" parent="1" source="ZiEFcWAVnRMvx_gPFMIt-53" style="endArrow=none;html=1;rounded=0;entryX=0.267;entryY=-0.225;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" target="ZiEFcWAVnRMvx_gPFMIt-45" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="500" as="sourcePoint" />
+            <mxPoint x="310" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-87" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="14.68" width="305.31" x="-62.66" y="404.75" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-88" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90.5" y="200" as="sourcePoint" />
+            <mxPoint x="89.5" y="259" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-90" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="89.5" y="570" as="sourcePoint" />
+            <mxPoint x="90.34" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-91" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=9;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95.26" y="280" as="sourcePoint" />
+            <mxPoint x="240" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-92" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-91" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;Enter Pickup&amp;amp; Destination&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-93" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.631;entryY=-0.406;entryDx=0;entryDy=0;entryPerimeter=0;" target="ZiEFcWAVnRMvx_gPFMIt-53" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="370" as="sourcePoint" />
+            <mxPoint x="200" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-94" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-93" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Confirm Ride" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-95" edge="1" parent="1" source="ZiEFcWAVnRMvx_gPFMIt-53" style="endArrow=classic;html=1;rounded=0;entryX=0.471;entryY=1.227;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.465;exitY=-0.043;exitDx=0;exitDy=0;exitPerimeter=0;" target="ZiEFcWAVnRMvx_gPFMIt-87" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="242.64999999999998" y="419.93" as="sourcePoint" />
+            <mxPoint x="74.25" y="419.43" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-96" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-95" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Assign Driver" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-97" edge="1" parent="1" source="ZiEFcWAVnRMvx_gPFMIt-53" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" target="ZiEFcWAVnRMvx_gPFMIt-87" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="242.64999999999998" y="490.5" as="sourcePoint" />
+            <mxPoint x="74.25" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZiEFcWAVnRMvx_gPFMIt-98" connectable="0" parent="ZiEFcWAVnRMvx_gPFMIt-97" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Notify Driver" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

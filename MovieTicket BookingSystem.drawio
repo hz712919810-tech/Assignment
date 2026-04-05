@@ -1,0 +1,204 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="2OzsXrev9vHTRVgtD8lS">
+    <mxGraphModel dx="772" dy="501" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="190" width="640" x="60" y="330" as="geometry" />
+        </mxCell>
+        <object label="User" id="SDbKHo-usWLNEn7UlTAT-2">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1">
+            <mxGeometry height="30" width="110" x="144.38" y="80" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="System" vertex="1">
+          <mxGeometry height="30" width="110" x="344.38" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Payment Gateway" vertex="1">
+          <mxGeometry height="30" width="110" x="534.38" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-5" edge="1" parent="1" source="SDbKHo-usWLNEn7UlTAT-2" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="130" as="sourcePoint" />
+            <mxPoint x="200" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="14.68" width="357.27" x="221.25" y="308.75" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="12.81" width="225.29" x="473.15" y="379.23" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-8" edge="1" parent="1" source="SDbKHo-usWLNEn7UlTAT-4" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="SDbKHo-usWLNEn7UlTAT-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="584" y="120" as="sourcePoint" />
+            <mxPoint x="580" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-9" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="60" y="430" as="sourcePoint" />
+            <mxPoint x="700.0000000000001" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[Payment Successful]" vertex="1">
+          <mxGeometry height="30" width="120" x="60" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[Payment Failed]" vertex="1">
+          <mxGeometry height="30" width="110" x="70" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-12" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=card;whiteSpace=wrap;size=20;arcSize=12;direction=west;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="40" width="80" x="60" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="alt" vertex="1">
+          <mxGeometry height="30" width="60" x="70" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="16.56" width="361.96" x="16.68" y="312.7" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-15" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="398.88" y="110" as="sourcePoint" />
+            <mxPoint x="399.88" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.942;entryY=-0.173;entryDx=0;entryDy=0;entryPerimeter=0;" target="SDbKHo-usWLNEn7UlTAT-6" value="Select movie &amp;amp; showtime">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="160" as="sourcePoint" />
+            <mxPoint x="310" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-18" edge="1" parent="1" source="SDbKHo-usWLNEn7UlTAT-14" style="endArrow=classic;html=1;rounded=0;exitX=0.825;exitY=1.124;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="190" as="sourcePoint" />
+            <mxPoint x="391" y="203" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-19" connectable="0" parent="SDbKHo-usWLNEn7UlTAT-18" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Show seats" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-20" edge="1" parent="1" source="SDbKHo-usWLNEn7UlTAT-14" style="endArrow=classic;html=1;rounded=0;entryX=0.617;entryY=-0.4;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.625;exitY=1.124;exitDx=0;exitDy=0;exitPerimeter=0;" target="SDbKHo-usWLNEn7UlTAT-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="290" as="sourcePoint" />
+            <mxPoint x="380" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-21" connectable="0" parent="SDbKHo-usWLNEn7UlTAT-20" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Enter Payment Details" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-22" edge="1" parent="1" source="SDbKHo-usWLNEn7UlTAT-14" style="endArrow=classic;html=1;rounded=0;entryX=0.716;entryY=-0.355;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.72;exitY=1.326;exitDx=0;exitDy=0;exitPerimeter=0;" target="SDbKHo-usWLNEn7UlTAT-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="260" as="sourcePoint" />
+            <mxPoint x="250" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-23" connectable="0" parent="SDbKHo-usWLNEn7UlTAT-22" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Select Seats" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-24" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="408.6" y="300" as="sourcePoint" />
+            <mxPoint x="580" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-25" connectable="0" parent="SDbKHo-usWLNEn7UlTAT-24" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Process Payment" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=0.73;exitY=-0.128;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="582.6" y="370" as="sourcePoint" />
+            <mxPoint x="408.6" y="371" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-27" connectable="0" parent="SDbKHo-usWLNEn7UlTAT-26" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Success" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=0.73;exitY=-0.128;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.723;entryY=1.044;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="394" y="370" as="sourcePoint" />
+            <mxPoint x="210" y="371" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-29" connectable="0" parent="SDbKHo-usWLNEn7UlTAT-28" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Send Ticket" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=0.73;exitY=-0.128;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.723;entryY=1.044;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="394" y="464.5" as="sourcePoint" />
+            <mxPoint x="210" y="465.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-31" connectable="0" parent="SDbKHo-usWLNEn7UlTAT-30" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Retry Booking" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.723;entryY=1.044;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="577" y="466" as="sourcePoint" />
+            <mxPoint x="408.6" y="465.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-33" connectable="0" parent="SDbKHo-usWLNEn7UlTAT-32" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Failed" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-34" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="197.16" y="500" as="sourcePoint" />
+            <mxPoint x="198" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-35" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="398.88" y="500" as="sourcePoint" />
+            <mxPoint x="400" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-36" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="585.3" y="490" as="sourcePoint" />
+            <mxPoint x="586" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Movie Ticket Booking System - Book Ticket&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="330" x="234.88" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-46" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="590" as="sourcePoint" />
+            <mxPoint x="210" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-47" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="580" as="sourcePoint" />
+            <mxPoint x="414.89" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-48" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="570" as="sourcePoint" />
+            <mxPoint x="580" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-49" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="576.1899999999999" y="570" as="sourcePoint" />
+            <mxPoint x="595.39" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-50" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="580" as="sourcePoint" />
+            <mxPoint x="390" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDbKHo-usWLNEn7UlTAT-51" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="580" as="sourcePoint" />
+            <mxPoint x="190" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
